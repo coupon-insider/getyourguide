@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://coupon-insider.github.io/getyourguide/sitemap.xml
+Sitemap: https://coupon-insider.github.io/getyourguide/sitemap.txt
